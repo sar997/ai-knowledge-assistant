@@ -1,0 +1,14 @@
+**
+!backend/
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/alembic.ini
+!backend/app/**
+!backend/migrations/**
+!backend/tests/**
+!frontend/
+!frontend/*.json
+!frontend/*.ts
+!frontend/index.html
+!frontend/src/**
+**/__pycache__
